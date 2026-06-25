@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Учебная практика Лето 2026", "Учебная практика Лето 2026\Учебная практика Лето 2026.csproj", "{7C77728F-D241-4A74-8943-2E6091231B5C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MonteCarloApp.Tests", "MonteCarloApp.Tests\MonteCarloApp.Tests.csproj", "{29A6E634-B1F4-4A19-9EA8-C4A951DB266D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Элементы решения", "Элементы решения", "{754FC069-D67B-A9D7-50A1-8D1CA196D8F1}"
+	ProjectSection(SolutionItems) = preProject
+		Учебная практика Лето 2026\photo_2026-06-25_14-56-44_1.ico = Учебная практика Лето 2026\photo_2026-06-25_14-56-44_1.ico
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7C77728F-D241-4A74-8943-2E6091231B5C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C77728F-D241-4A74-8943-2E6091231B5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C77728F-D241-4A74-8943-2E6091231B5C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C77728F-D241-4A74-8943-2E6091231B5C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{29A6E634-B1F4-4A19-9EA8-C4A951DB266D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29A6E634-B1F4-4A19-9EA8-C4A951DB266D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29A6E634-B1F4-4A19-9EA8-C4A951DB266D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29A6E634-B1F4-4A19-9EA8-C4A951DB266D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5C6F32E5-3E3E-48B0-A897-FED302EA5068}
+	EndGlobalSection
+EndGlobal
